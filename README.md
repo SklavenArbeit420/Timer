@@ -1,0 +1,1 @@
+This was like 10 mins of coding i hate myself
